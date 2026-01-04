@@ -1,0 +1,7 @@
+# Python: 3.11 or 3.12 ONLY
+
+langgraph==0.2.34
+langchain-core==0.3.38
+langchain-ollama>=0.1.0
+langchain-mcp-adapters>=0.1.7
+typing-extensions>=4.9.0
